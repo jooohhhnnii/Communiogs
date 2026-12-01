@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parti Communiogs – Le parti des prolétaires, celui de l’or noir</title>
+<meta name="description" content="Sous l’engrenage et l’étoile, le pétrole est notre moteur. Site officiel du Parti Communiogs, avant-garde des classes ouvrières du monde entier.">
+<meta property="og:image" content="logo.png">
+<meta property="og:title" content="Parti Communiogs">
+<meta property="og:description" content="Sous l’engrenage et l’étoile, le pétrole est notre moteur.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --petrole: #0e2a30;
+    --petrole-deep: #0a1f24;
+    --oil: #070d0f;
+    --red: #c9291d;
+    --gold: #e3a62b;
+    --bone: #ede6d3;
+    --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--petrole);
+    color: var(--bone);
+    font-family: var(--text);
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+  /* En-tête */
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; padding: 1rem clamp(1.25rem, 5vw, 4rem);
+    position: absolute; inset: 0 0 auto 0; z-index: 5;
+  }
+  .topbar .mark {
+    font-family: var(--display); font-weight: 900; font-size: 1.5rem;
+    letter-spacing: .04em; text-decoration: none; text-transform: uppercase;
+  }
+  .mark { display: inline-flex; align-items: center; gap: .6rem; }
+  .mark img { width: 2.5rem; height: 2.5rem; }
+  .topbar nav { display: flex; gap: 1.5rem; }
+  .topbar nav a {
+    font-family: var(--display); font-weight: 700; font-size: 1.15rem;
+    letter-spacing: .06em; text-decoration: none; text-transform: uppercase;
+    padding: .25rem 0; border-bottom: 2px solid transparent;
+  }
+  .topbar nav a:hover { border-bottom-color: var(--gold); }
+
+  /* Hero */
+  .hero {
+    position: relative; min-height: 100vh; min-height: 100svh;
+    display: grid; grid-template-columns: 1.15fr .85fr; overflow: hidden;
+    background: var(--petrole);
+  }
+  .hero-copy {
+    padding: clamp(6rem, 14vh, 9rem) clamp(1.25rem, 5vw, 4rem) clamp(2.5rem, 7vh, 4rem);
+    display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 2;
+  }
+  .hero h1 {
+    margin: 0; font-family: var(--display); font-weight: 900; text-transform: uppercase;
+    font-size: clamp(4.2rem, 13.5vw, 11.5rem); line-height: .82; letter-spacing: -.01em;
+    color: var(--bone);
+  }
+  .slogan {
+    margin: 2rem 0 0; max-width: 24ch;
+    font-family: var(--display); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(1.6rem, 3.4vw, 2.7rem); line-height: 1.02; color: var(--gold);
+  }
+  .actions { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 2.5rem; }
+  .btn {
+    display: inline-block; padding: .8rem 1.6rem; text-decoration: none;
+    font-family: var(--display); font-weight: 900; font-size: 1.3rem;
+    letter-spacing: .05em; text-transform: uppercase;
+    border: 3px solid var(--bone); transition: background .15s, color .15s, border-color .15s;
+  }
+  .btn-solid { background: var(--red); border-color: var(--red); color: var(--bone); }
+  .btn-solid:hover { background: var(--bone); border-color: var(--bone); color: var(--red); }
+  .btn-line:hover { background: var(--bone); color: var(--petrole); }
+
+  .hero-art {
+    position: relative; background: var(--oil);
+    clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
+    display: grid; place-items: center; padding: 6rem 1.5rem 3rem 5rem;
+  }
+  .emblem { width: min(100%, 34rem); height: auto; display: block; filter: drop-shadow(0 0 40px rgba(227,166,43,.25)); }
+
+  /* Sections */
+  section { padding: clamp(4rem, 10vw, 8rem) clamp(1.25rem, 5vw, 4rem); }
+  h2 {
+    margin: 0 0 1.5rem; font-family: var(--display); font-weight: 900;
+    text-transform: uppercase; line-height: .9; letter-spacing: -.005em;
+    font-size: clamp(2.6rem, 6.5vw, 5.5rem);
+  }
+
+  .manifeste { background: var(--bone); color: var(--oil); }
+  .manifeste .inner { max-width: 62rem; margin: 0 auto; }
+  .manifeste h2 { color: var(--red); }
+  .manifeste p.lead {
+    margin: 0; font-size: clamp(1.45rem, 3vw, 2.15rem); line-height: 1.4; font-weight: 600;
+    max-width: 34em;
+  }
+  .manifeste p.lead + p.lead { margin-top: 1.5rem; font-weight: 400; font-style: italic; }
+
+  .piliers { background: var(--petrole-deep); }
+  .piliers .inner { max-width: 74rem; margin: 0 auto; }
+  .piliers-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.5rem, 3vw, 3rem);
+    margin-top: 2.5rem;
+  }
+  .pilier { border-left: 6px solid var(--red); padding-left: 1.25rem; }
+  .pilier h3 {
+    margin: 0 0 .6rem; font-family: var(--display); font-weight: 900;
+    font-size: 2.1rem; text-transform: uppercase; line-height: 1; color: var(--gold);
+  }
+  .pilier p { margin: 0; max-width: 32ch; }
+
+  .vote { background: var(--gold); color: var(--oil); }
+  .vote .inner {
+    max-width: 74rem; margin: 0 auto; display: grid;
+    grid-template-columns: 1fr auto; gap: 2.5rem; align-items: end;
+  }
+  .vote h2 { margin: 0; font-size: clamp(3rem, 9vw, 8rem); line-height: .85; }
+  .vote .btn { border-color: var(--oil); background: var(--oil); color: var(--gold); }
+  .vote .btn:hover { background: var(--red); border-color: var(--red); color: var(--bone); }
+
+  footer {
+    background: var(--oil); padding: 2rem clamp(1.25rem, 5vw, 4rem);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;
+    font-size: 1rem;
+  }
+  footer .mark { font-family: var(--display); font-weight: 900; font-size: 1.3rem; text-transform: uppercase; }
+  footer a:hover { color: var(--gold); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-art {
+      clip-path: polygon(0 12%, 100% 0, 100% 100%, 0 100%);
+      padding: 5rem 1.5rem 2.5rem; margin-top: -1.5rem;
+    }
+    .emblem { width: min(80%, 22rem); }
+    .piliers-grid { grid-template-columns: 1fr; }
+    .vote .inner { grid-template-columns: 1fr; }
+    .topbar nav { gap: 1rem; }
+  }
+  @media (max-width: 480px) {
+    .topbar nav a:first-child { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="mark" href="#haut"><img src="logo.png" alt="" width="40" height="40">Communiogs</a>
+  <nav aria-label="Navigation principale">
+    <a href="#manifeste">Manifeste</a>
+    <a href="#piliers">Nos fondations</a>
+    <a href="#vote">Voter</a>
+  </nav>
+</header>
+
+<main id="haut">
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>Commu&shy;niogs</h1>
+      <p class="slogan">Sous l’engrenage et l’étoile, le pétrole est notre moteur.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#manifeste">Lire le manifeste</a>
+        <a class="btn btn-line" href="https://www.instagram.com/communiogs/" target="_blank" rel="noopener noreferrer">Suivre sur Instagram</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <img class="emblem" src="logo.png" alt="Logo du Parti Communiogs : un engrenage doré, une faucille et un marteau, un derrick de forage et les mots « Pour servir le peuple »" width="700" height="700">
+    </div>
+  </div>
+
+  <section class="manifeste" id="manifeste">
+    <div class="inner">
+      <h2>Le Parti Communiogs</h2>
+      <p class="lead">Fondé à l’issue de la Grande Contamination, le Parti Communiogs est l’avant-garde des classes ouvrières du monde entier.</p>
+      <p class="lead">Le pétrole infecté n’est à nos yeux pas une malédiction mais au contraire une épreuve qui pourra permettre aux peuples du monde de s’unir sous une bannière commune, au prix d’une seule nation.</p>
+    </div>
+  </section>
+
+  <section class="piliers" id="piliers">
+    <div class="inner">
+      <h2>Nos fondations</h2>
+      <div class="piliers-grid">
+        <article class="pilier">
+          <h3>L’avant-garde</h3>
+          <p>Née de la Grande Contamination, notre organisation marche en tête des classes ouvrières du monde entier.</p>
+        </article>
+        <article class="pilier">
+          <h3>L’épreuve</h3>
+          <p>Le pétrole infecté n’est pas une malédiction. C’est l’épreuve qui peut rassembler les peuples.</p>
+        </article>
+        <article class="pilier">
+          <h3>La bannière</h3>
+          <p>Une seule bannière commune pour tous les peuples, au prix d’une seule nation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="vote" id="vote">
+    <div class="inner">
+      <h2>Votez le parti des prolétaires, celui de l’or noir.</h2>
+      <a class="btn" href="https://www.instagram.com/communiogs/" target="_blank" rel="noopener noreferrer">Rejoindre le mouvement</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="mark"><img src="logo.png" alt="" width="40" height="40">Parti Communiogs</span>
+  <a href="https://www.instagram.com/communiogs/" target="_blank" rel="noopener noreferrer">Instagram : @communiogs</a>
+</footer>
+
+</body>
+</html>
